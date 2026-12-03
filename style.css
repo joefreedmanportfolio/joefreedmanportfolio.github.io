@@ -106,7 +106,7 @@ html, body, #root { margin: 0; min-height: 100%; }
     gap: clamp(32px, 6vh, 72px); min-height: 760px; padding: 48px 0 24px;
 }
 .mn-mono {
-    font-family: ui-monospace, 'SF Mono', Menlo, Consolas, monospace;
+    font-family: -apple-system,BlinkMacSystemFont,'Helvetica Neue',Helvetica,Arial,sans-serif;
     font-size: 10px; letter-spacing: 0.14em; text-transform: uppercase; line-height: 1.9;
     color: var(--mn-muted);
 }
@@ -140,7 +140,7 @@ html, body, #root { margin: 0; min-height: 100%; }
 }
 .mn-index {
     display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px 28px;
-    font-family: ui-monospace, 'SF Mono', Menlo, Consolas, monospace;
+    font-family: -apple-system,BlinkMacSystemFont,'Helvetica Neue',Helvetica,Arial,sans-serif;
     font-size: 10px; letter-spacing: 0.14em; text-transform: uppercase;
 }
 .mn-index a {
@@ -185,7 +185,7 @@ img.mn-idx-thumb { display: none; }
 .mn-menu-btn, .mn-layout-m { display: none; }
 .mn-menu-btn, .mn-menu-x {
     background: none; border: 0; font: inherit;
-    font-family: ui-monospace, 'SF Mono', Menlo, Consolas, monospace;
+    font-family: -apple-system,BlinkMacSystemFont,'Helvetica Neue',Helvetica,Arial,sans-serif;
     font-size: 11px; letter-spacing: 0.14em; text-transform: uppercase;
     color: var(--mn-muted); cursor: pointer; padding: 10px 0;
     transition: color 0.18s ease;
@@ -204,8 +204,8 @@ img.mn-idx-thumb { display: none; }
     font-size: 24px; font-weight: 300; letter-spacing: -0.01em;
     color: var(--mn-ink); text-decoration: none;
 }
-.mn-menu nav a .mn-idx-num { font-family: ui-monospace, 'SF Mono', Menlo, Consolas, monospace; font-size: 10px; margin-right: 10px; }
-.mn-menu-count { font-family: ui-monospace, 'SF Mono', Menlo, Consolas, monospace; font-size: 10px; letter-spacing: 0.1em; color: var(--mn-muted); }
+.mn-menu nav a .mn-idx-num { font-family: -apple-system,BlinkMacSystemFont,'Helvetica Neue',Helvetica,Arial,sans-serif; font-size: 10px; margin-right: 10px; }
+.mn-menu-count { font-family: -apple-system,BlinkMacSystemFont,'Helvetica Neue',Helvetica,Arial,sans-serif; font-size: 10px; letter-spacing: 0.1em; color: var(--mn-muted); }
 .mn-menu nav a.mn-menu-sub { font-size: 15px; color: var(--mn-muted); padding-left: 36px; }
 
 @media (max-width: 640px) {
@@ -307,3 +307,6 @@ img.mn-idx-thumb { display: none; }
 }
 
 .mn-menu[hidden] { display: none; }
+
+.mn-top nav a+a{position:relative}.mn-top nav a+a:before{content:'';position:absolute;left:-14px;top:-2px;bottom:1px;border-left:1px solid var(--mn-ink)}
+.mn-wordmark{font-family:'Rock Salt',cursive;font-weight:400;font-size:13px;letter-spacing:0;text-transform:none}
