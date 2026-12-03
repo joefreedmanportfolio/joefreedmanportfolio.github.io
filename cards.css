@@ -1,3 +1,5 @@
+.cd-card.cd-has{display:grid;grid-template-columns:72px 1fr;column-gap:14px;row-gap:6px;align-items:start;align-content:start}.cd-has .cd-img{grid-column:1;grid-row:1/5;width:72px;height:72px;object-fit:cover;display:block}.cd-has>:not(.cd-img):not(.cd-open){grid-column:2}.cd-has .cd-syn{font:400 13px/1.45 -apple-system,BlinkMacSystemFont,'Helvetica Neue',Helvetica,Arial,sans-serif;color:#444}.cd-has .cd-meta{margin-top:4px}.cd-has .cd-title{padding-right:22px}
+@media(min-width:700px){.cd-has{grid-template-columns:88px 1fr!important}.cd-has .cd-img{width:88px;height:88px}}
 
 .cd-wrap{max-width:1120px;margin:0 auto;padding:0 20px}
 .cd-top{display:flex;justify-content:space-between;align-items:flex-end;gap:32px;margin:48px 0 28px}
