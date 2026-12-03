@@ -309,5 +309,5 @@ img.mn-idx-thumb { display: none; }
 .mn-menu[hidden] { display: none; }
 
 .mn-top>nav>*+*{position:relative}.mn-top>nav>*+*:before{content:'';position:absolute;left:-14px;top:-2px;bottom:1px;border-left:1px solid var(--mn-ink)}
-.ph-hero{margin-bottom:26px!important}.ph-div{border:0;border-top:1px solid var(--mn-ink);margin:0 -48px 22px;height:0}.mn-strip{margin-top:0!important;padding-top:22px!important}@media(max-width:860px){.ph-div{margin:0 -20px 22px}}
+.ph-hero{margin-bottom:26px!important}.ph-div{border:0;border-top:1px solid var(--mn-ink);margin:-38px -48px 22px;height:0;position:relative}.mn-strip{margin-top:0!important;padding-top:22px!important}@media(max-width:860px){.ph-div{margin:0 -20px 22px}}
 
