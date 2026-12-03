@@ -310,4 +310,4 @@ img.mn-idx-thumb { display: none; }
 
 .mn-top>nav>*+*{position:relative}.mn-top>nav>*+*:before{content:'';position:absolute;left:-14px;top:-2px;bottom:1px;border-left:1px solid var(--mn-ink)}
 .ph-hero{margin-bottom:0}.mn-strip{border-top:1px solid var(--mn-ink);margin-top:36px;padding-top:36px}
-.mn-wordmark{font-family:'Rock Salt',cursive;font-weight:400;font-size:13px;letter-spacing:0;text-transform:none}
+
