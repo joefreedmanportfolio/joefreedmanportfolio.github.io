@@ -1,0 +1,57 @@
+<!DOCTYPE html><html lang="en"><head><meta name="robots" content="noindex,nofollow"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Joe Freedman</title><meta name="description" content="Joe Freedman. Photography, writing, digital marketing and DJ work. Brooklyn, NY."><link rel="stylesheet" href="/style.css"><link rel="stylesheet" href="/site.css"><style>
+.lv{max-width:1000px;margin:0 auto;padding:0 20px}
+.lv-title{text-align:center;padding:56px 0 8px}
+.lv-stage{position:relative;width:100%;aspect-ratio:1000/680;margin:0 auto}
+.lv-fig{position:absolute;left:29%;top:4.4%;height:91.2%;width:auto;mix-blend-mode:multiply;animation:lv-breathe 7s ease-in-out infinite;pointer-events:none;user-select:none}
+@keyframes lv-breathe{0%,100%{transform:translateY(0)}50%{transform:translateY(-5px)}}
+.lv-lines{position:absolute;inset:0;width:100%;height:100%;overflow:visible;pointer-events:none}
+.lv-lines path{fill:none;stroke:#111;stroke-width:1;stroke-dasharray:4 5;stroke-dashoffset:600;animation:lv-draw 1.6s .3s ease forwards,lv-flow 14s 2s linear infinite;opacity:.55}
+.lv-lines circle{fill:#111;opacity:0;animation:lv-pop .4s 1.6s forwards}
+@keyframes lv-draw{to{stroke-dashoffset:0}}
+@keyframes lv-flow{to{stroke-dashoffset:-200}}
+@keyframes lv-pop{to{opacity:1}}
+.lv-node{position:absolute;width:26%;display:block;text-decoration:none;color:#111;background:rgba(250,250,250,.92);border:1px solid #111;padding:14px 16px 13px;opacity:0;transform:translateY(10px);animation:lv-in .7s forwards;transition:background .25s,color .25s,transform .25s,box-shadow .25s}
+.lv-node:nth-of-type(1){animation-delay:.5s}.lv-node:nth-of-type(2){animation-delay:.7s}.lv-node:nth-of-type(3){animation-delay:.9s}.lv-node:nth-of-type(4){animation-delay:1.1s}
+@keyframes lv-in{to{opacity:1;transform:none}}
+.lv-node:hover,.lv-node:focus-visible{background:#111;color:#fafafa;transform:translate(0,-3px);box-shadow:5px 5px 0 rgba(17,17,17,.18);outline:none}
+.lv-node:active{transform:scale(.98)}
+.lv-n{font:11px/1 ui-monospace,Menlo,monospace;letter-spacing:.14em;color:#8a8a8a;display:flex;justify-content:space-between;align-items:center}
+.lv-node:hover .lv-n,.lv-node:focus-visible .lv-n{color:#bbb}
+.lv-t{display:block;font:700 17px/1.15 ui-monospace,Menlo,monospace;letter-spacing:.1em;text-transform:uppercase;margin:9px 0 6px}
+.lv-d{display:block;font:11px/1.5 ui-monospace,Menlo,monospace;letter-spacing:.12em;text-transform:uppercase;color:#8a8a8a}
+.lv-node:hover .lv-d,.lv-node:focus-visible .lv-d{color:#bbb}
+.lv-arrow{display:inline-block;transition:transform .25s}.lv-node:hover .lv-arrow,.lv-node:focus-visible .lv-arrow{transform:translateX(5px)}
+.lv-chips{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px}
+.lv-chips a{font:10px/1 ui-monospace,Menlo,monospace;letter-spacing:.1em;text-transform:uppercase;color:#111;border:1px solid #bbb;padding:6px 8px;text-decoration:none;background:#fafafa;transition:background .2s,color .2s,border-color .2s}
+.lv-chips a:hover,.lv-chips a:focus-visible{background:#111;color:#fafafa;border-color:#111;outline:none}
+.lv-photo{left:3%;top:9%}.lv-write{right:3%;top:9%}.lv-dm{left:3%;top:58%}.lv-dj{right:3%;top:58%}
+.lv-photo-wrap{position:absolute;left:3%;top:9%;width:26%;opacity:0;animation:lv-in .7s .5s forwards}
+.lv-photo-wrap .lv-node{left:auto;top:auto;position:relative;width:100%;opacity:1;transform:none;animation:none}
+.lv-photo-wrap .lv-node:hover{transform:translate(0,-3px)}
+.lv-photo-wrap .lv-chips{margin-top:8px}
+/* node glyphs */
+.lv-g{display:inline-flex;gap:2px;align-items:flex-end;height:12px}
+.lv-eq i{display:block;width:3px;background:currentColor;height:4px;animation:lv-eq 1s ease-in-out infinite}
+.lv-eq i:nth-child(2){animation-delay:.2s}.lv-eq i:nth-child(3){animation-delay:.4s}.lv-eq i:nth-child(4){animation-delay:.1s}
+@keyframes lv-eq{0%,100%{height:3px}50%{height:12px}}
+.lv-bars i{display:block;width:3px;background:currentColor}.lv-bars i:nth-child(1){height:4px}.lv-bars i:nth-child(2){height:7px}.lv-bars i:nth-child(3){height:10px}.lv-bars i:nth-child(4){height:12px;animation:lv-blink 2s infinite}
+.lv-cur{display:inline-block;width:7px;height:12px;background:currentColor;animation:lv-blink 1s steps(1) infinite}
+@keyframes lv-blink{50%{opacity:0}}
+.lv-vf{width:12px;height:12px;border:1px solid currentColor;position:relative;animation:lv-focus 3s ease-in-out infinite}
+@keyframes lv-focus{0%,100%{transform:scale(1)}50%{transform:scale(.7)}}
+@media(max-width:719px){
+.lv-stage{aspect-ratio:auto;display:flex;flex-direction:column;align-items:stretch;padding-bottom:10px}.lv-fig{align-self:center}.lv-node,.lv-photo-wrap{width:auto!important}
+.lv-fig{position:relative;left:auto;top:auto;height:auto;width:62%;max-width:300px}
+.lv-lines{display:none}
+.lv-stage:before{content:"";position:absolute;left:50%;top:380px;bottom:30px;border-left:1px dashed #111;opacity:.45}
+.lv-node,.lv-photo-wrap{position:relative;left:auto;right:auto;top:auto;width:100%;margin-top:14px}
+.lv-photo-wrap{margin-top:0}
+.lv-node,.lv-photo-wrap,.lv-photo-wrap .lv-node{left:0!important;right:0!important;top:0!important;position:relative!important}
+.lv-node{background:#fafafa}
+}
+@media(prefers-reduced-motion:reduce){.lv-fig,.lv-lines path,.lv-eq i,.lv-cur,.lv-vf,.lv-bars i{animation:none!important}.lv-lines path{stroke-dashoffset:0}.lv-node,.lv-photo-wrap,.lv-lines circle{animation:none!important;opacity:1;transform:none}}
+</style></head><body><div class="mn-page"><main><div class="lv"><div class="mn-title lv-title"><h1>Joe Freedman</h1><p class="mn-mono">Brooklyn, NY</p></div><div class="lv-stage"><img class="lv-fig" src="/photos/sketch.jpg" alt="Ink sketch of a tall figure in a ribbed sweater and patched jeans" width="430" height="635"><svg class="lv-lines" viewBox="0 0 1000 680" preserveAspectRatio="none" aria-hidden="true">
+<path d="M285,118 C380,118 380,362 441,362"/><circle cx="441" cy="362" r="3.5"/>
+<path d="M715,118 C620,118 620,342 546,342"/><circle cx="546" cy="342" r="3.5"/>
+<path d="M285,450 C380,450 400,469 466,469"/><circle cx="466" cy="469" r="3.5"/>
+<path d="M715,450 C620,450 600,508 526,508"/><circle cx="526" cy="508" r="3.5"/></svg><div class="lv-photo-wrap"><a class="lv-node lv-photo" href="/photography/"><span class="lv-n"><span>01</span><span class="lv-g lv-vf"></span></span><span class="lv-t">Photography <span class="lv-arrow">&rarr;</span></span><span class="lv-d">Portraits, events, BTS</span></a><div class="lv-chips"><a href="/portraits/">Portraits</a><a href="/outlander/">Outlander</a><a href="/sadder-days/">Sadder Days</a><a href="/landscapes/">Landscapes/Nature</a><a href="/all/">All</a></div></div><a class="lv-node lv-write" href="/writing/"><span class="lv-n"><span>02</span><span class="lv-cur"></span></span><span class="lv-t">Writing <span class="lv-arrow">&rarr;</span></span><span class="lv-d">Reporting, essays, copy, press</span></a><a class="lv-node lv-dm" href="/digital-marketing/"><span class="lv-n"><span>03</span><span class="lv-g lv-bars"><i></i><i></i><i></i><i></i></span></span><span class="lv-t">Digital Marketing <span class="lv-arrow">&rarr;</span></span><span class="lv-d">Social, campaigns, creator work</span></a><a class="lv-node lv-dj" href="/dj/"><span class="lv-n"><span>04</span><span class="lv-g lv-eq"><i></i><i></i><i></i><i></i></span></span><span class="lv-t">DJ <span class="lv-arrow">&rarr;</span></span><span class="lv-d">House, rap, afrobeats, ambient</span></a></div></div><footer class="mn-foot"><h2>Contact</h2><p><a href="mailto:joe.freedman29@gmail.com">joe.freedman29@gmail.com</a></p><p class="mn-links"><a href="https://www.instagram.com/joe_freedman">Instagram</a> <a href="https://linkedin.com/in/joe-freedman-321673194">LinkedIn</a></p><p class="mn-copy">&copy; 2026 Joe Freedman</p></footer></main></div></body></html>
