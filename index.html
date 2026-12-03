@@ -1,57 +1,60 @@
 <!DOCTYPE html><html lang="en"><head><meta name="robots" content="noindex,nofollow"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Joe Freedman</title><meta name="description" content="Joe Freedman. Photography, writing, digital marketing and DJ work. Brooklyn, NY."><link rel="stylesheet" href="/style.css"><link rel="stylesheet" href="/site.css"><style>
-.lv{max-width:1000px;margin:0 auto;padding:0 20px}
-.lv-title{text-align:center;padding:56px 0 8px}.lv-title .mn-mono{font-weight:700;color:#333}
-.lv-stage{position:relative;width:100%;aspect-ratio:1000/680;margin:0 auto}
-.lv-fig{position:absolute;left:29%;top:4.4%;height:91.2%;width:auto;mix-blend-mode:multiply;animation:lv-breathe 7s ease-in-out infinite;pointer-events:none;user-select:none}
-@keyframes lv-breathe{0%,100%{transform:translateY(0)}50%{transform:translateY(-5px)}}
-.lv-lines{position:absolute;inset:0;width:100%;height:100%;overflow:visible;pointer-events:none}
-.lv-lines path{fill:none;stroke:#000;stroke-width:1.5;stroke-dasharray:4 5;animation:lv-flow 14s linear infinite;opacity:.7}
-.lv-lines circle{fill:#000}
-@keyframes lv-draw{to{stroke-dashoffset:0}}
-@keyframes lv-flow{to{stroke-dashoffset:-200}}
-@keyframes lv-pop{to{opacity:1}}
-.lv-node{position:absolute;width:28%;display:block;text-decoration:none;color:#000;background:rgba(250,250,250,.94);border:2px solid #000;padding:14px 16px 13px;transition:background .25s,color .25s,transform .25s,box-shadow .25s}
-.lv-node:nth-of-type(1){animation-delay:.5s}.lv-node:nth-of-type(2){animation-delay:.7s}.lv-node:nth-of-type(3){animation-delay:.9s}.lv-node:nth-of-type(4){animation-delay:1.1s}
-@keyframes lv-in{to{opacity:1;transform:none}}
-.lv-node:hover,.lv-node:focus-visible{background:#111;color:#fafafa;transform:translate(0,-3px);box-shadow:5px 5px 0 rgba(17,17,17,.18);outline:none}
-.lv-node:active{transform:scale(.98)}
-.lv-n{font:700 12px/1 ui-monospace,Menlo,monospace;letter-spacing:.14em;color:#444;display:flex;justify-content:space-between;align-items:center}
-.lv-node:hover .lv-n,.lv-node:focus-visible .lv-n{color:#bbb}
-.lv-t{display:block;font:800 clamp(14px,1.9vw,20px)/1.15 ui-monospace,Menlo,monospace;letter-spacing:.06em;text-transform:uppercase;margin:9px 0 6px}
-.lv-d{display:block;font:700 clamp(10px,1.1vw,12px)/1.5 ui-monospace,Menlo,monospace;letter-spacing:.08em;text-transform:uppercase;color:#333}
-.lv-node:hover .lv-d,.lv-node:focus-visible .lv-d{color:#bbb}
-.lv-arrow{display:inline-block;transition:transform .25s}.lv-node:hover .lv-arrow,.lv-node:focus-visible .lv-arrow{transform:translateX(5px)}
-.lv-chips{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px}
-.lv-chips a{font:700 clamp(9px,1vw,11px)/1 ui-monospace,Menlo,monospace;letter-spacing:.08em;text-transform:uppercase;color:#000;border:1.5px solid #000;padding:6px 8px;text-decoration:none;background:#fafafa;transition:background .2s,color .2s,border-color .2s}
-.lv-chips a:hover,.lv-chips a:focus-visible{background:#111;color:#fafafa;border-color:#111;outline:none}
-.lv-photo{left:3%;top:9%}.lv-write{right:3%;top:9%}.lv-dm{left:3%;top:58%}.lv-dj{right:3%;top:58%}
-.lv-photo-wrap{position:absolute;left:3%;top:9%;width:28%}
-.lv-photo-wrap .lv-node{left:auto;top:auto;position:relative;width:100%;transform:none}
-.lv-photo-wrap .lv-node:hover{transform:translate(0,-3px)}
-.lv-photo-wrap .lv-chips{margin-top:8px}
-/* node glyphs */
-.lv-g{display:inline-flex;gap:2px;align-items:flex-end;height:12px}
-.lv-eq i{display:block;width:3px;background:currentColor;height:4px;animation:lv-eq 1s ease-in-out infinite}
-.lv-eq i:nth-child(2){animation-delay:.2s}.lv-eq i:nth-child(3){animation-delay:.4s}.lv-eq i:nth-child(4){animation-delay:.1s}
-@keyframes lv-eq{0%,100%{height:3px}50%{height:12px}}
-.lv-bars i{display:block;width:3px;background:currentColor}.lv-bars i:nth-child(1){height:4px}.lv-bars i:nth-child(2){height:7px}.lv-bars i:nth-child(3){height:10px}.lv-bars i:nth-child(4){height:12px;animation:lv-blink 2s infinite}
-.lv-cur{display:inline-block;width:7px;height:12px;background:currentColor;animation:lv-blink 1s steps(1) infinite}
-@keyframes lv-blink{50%{opacity:0}}
-.lv-vf{width:12px;height:12px;border:1px solid currentColor;position:relative;animation:lv-focus 3s ease-in-out infinite}
-@keyframes lv-focus{0%,100%{transform:scale(1)}50%{transform:scale(.7)}}
+body{background:#fafafa}
+.lt{position:sticky;top:0;z-index:50;background:rgba(250,250,250,.94);backdrop-filter:blur(8px);border-bottom:2px solid #000}
+.lt-in{max-width:1100px;margin:0 auto;padding:12px 20px;display:flex;align-items:center;justify-content:space-between;gap:16px}
+.lt-mark{font:800 15px/1 ui-monospace,Menlo,monospace;letter-spacing:.08em;text-transform:uppercase;color:#000;text-decoration:none;white-space:nowrap}
+.lt nav{display:flex;gap:6px 24px;flex-wrap:wrap;justify-content:flex-end}
+.lt nav a{font:800 13px/1 ui-monospace,Menlo,monospace;letter-spacing:.1em;text-transform:uppercase;color:#000;text-decoration:none;padding:6px 0;border-bottom:2px solid transparent}
+.lt nav a:hover,.lt nav a.on{border-bottom-color:#000}
+.lh{max-width:1100px;margin:0 auto;padding:36px 20px 20px;text-align:center}
+.lh h1{font:800 clamp(30px,6vw,60px)/1 ui-monospace,Menlo,monospace;letter-spacing:.04em;text-transform:uppercase;color:#000}
+.lh p{font:700 13px/1.4 ui-monospace,Menlo,monospace;letter-spacing:.16em;text-transform:uppercase;color:#333;margin-top:10px}
+.lh img{display:block;margin:22px auto 0;height:min(74vh,720px);width:auto;max-width:90%;mix-blend-mode:multiply;animation:lb 7s ease-in-out infinite}
+@keyframes lb{0%,100%{transform:translateY(0)}50%{transform:translateY(-5px)}}
+.lh .lscroll{margin-top:14px;font:800 12px/1 ui-monospace,Menlo,monospace;letter-spacing:.18em;text-transform:uppercase;color:#000}
+.ls{max-width:1100px;margin:0 auto;padding:72px 20px 8px;scroll-margin-top:56px}
+.ls-head{display:flex;align-items:baseline;justify-content:space-between;gap:16px;border-top:2px solid #000;padding-top:14px;flex-wrap:wrap}
+.ls-n{font:800 13px/1 ui-monospace,Menlo,monospace;letter-spacing:.14em;color:#444}
+.ls h2{font:800 clamp(26px,4.4vw,44px)/1.05 ui-monospace,Menlo,monospace;letter-spacing:.03em;text-transform:uppercase;color:#000;margin:10px 0 6px}
+.ls-sub{font:700 13px/1.5 ui-monospace,Menlo,monospace;letter-spacing:.06em;text-transform:uppercase;color:#333}
+.ls-more{font:800 13px/1 ui-monospace,Menlo,monospace;letter-spacing:.12em;text-transform:uppercase;color:#000;text-decoration:none;border:2px solid #000;padding:10px 14px;display:inline-block;transition:background .2s,color .2s}
+.ls-more:hover{background:#000;color:#fafafa}
+.ls-body{margin-top:26px}
+.ph{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}
+.ph a{display:block;position:relative;aspect-ratio:3/4;overflow:hidden;background:#e6e6e6;text-decoration:none}
+.ph img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .6s}
+.ph a:hover img{transform:scale(1.04)}
+.ph span{position:absolute;left:0;bottom:0;background:#000;color:#fafafa;font:800 11px/1 ui-monospace,Menlo,monospace;letter-spacing:.1em;text-transform:uppercase;padding:7px 9px}
+.wr a.wl{display:flex;justify-content:space-between;align-items:baseline;gap:16px;padding:18px 0;border-bottom:2px solid #000;text-decoration:none;color:#000;transition:padding .25s}
+.wr a.wl:hover{padding-left:12px}
+.wr .wt{font:800 clamp(17px,2.6vw,26px)/1.2 ui-monospace,Menlo,monospace}
+.wr .wm{font:700 12px/1.3 ui-monospace,Menlo,monospace;letter-spacing:.08em;text-transform:uppercase;color:#333;text-align:right;white-space:nowrap}
+.st{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.st a{display:block;border:2px solid #000;padding:20px 18px;text-decoration:none;color:#000;transition:background .25s,color .25s}
+.st a:hover{background:#000;color:#fafafa}
+.st b{display:block;font:800 clamp(38px,6vw,64px)/1 ui-monospace,Menlo,monospace;letter-spacing:-.02em}
+.st i{display:block;font:800 12px/1.3 ui-monospace,Menlo,monospace;letter-spacing:.1em;text-transform:uppercase;font-style:normal;margin-top:6px}
+.st em{display:block;font:700 12px/1.5 ui-monospace,Menlo,monospace;letter-spacing:.05em;text-transform:uppercase;font-style:normal;margin-top:12px;color:#333}
+.st a:hover em{color:#ccc}
+.dj{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+.dj a,.dj div{display:block;aspect-ratio:4/5;overflow:hidden;background:#e6e6e6}
+.dj img{width:100%;height:100%;object-fit:cover;display:block}
+.dj-tags{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
+.dj-tags span{font:800 12px/1 ui-monospace,Menlo,monospace;letter-spacing:.1em;text-transform:uppercase;border:2px solid #000;padding:8px 10px}
+/* reveal: only hidden once JS has marked the page and the element is still below the fold */
+.rv-on .rv{opacity:0;transform:translateY(34px);transition:opacity 1.1s ease,transform 1.1s ease}
+.rv-on .rv.in{opacity:1;transform:none}
+.rv-on .rv:nth-child(2){transition-delay:.12s}.rv-on .rv:nth-child(3){transition-delay:.24s}.rv-on .rv:nth-child(4){transition-delay:.36s}
 @media(max-width:860px){
-.lv-stage{aspect-ratio:auto;display:flex;flex-direction:column;align-items:stretch;padding-bottom:10px}.lv-fig{align-self:center}.lv-node,.lv-photo-wrap{width:auto!important}
-.lv-fig{position:relative;left:auto;top:auto;height:auto;width:62%;max-width:300px}
-.lv-lines{display:none}
-.lv-stage:before{content:"";position:absolute;left:50%;top:380px;bottom:30px;border-left:1px dashed #111;opacity:.45}
-.lv-node,.lv-photo-wrap{position:relative;left:auto;right:auto;top:auto;width:100%;margin-top:14px}
-.lv-photo-wrap{margin-top:0}
-.lv-node,.lv-photo-wrap,.lv-photo-wrap .lv-node{left:0!important;right:0!important;top:0!important;position:relative!important}
-.lv-node{background:#fafafa}
+.lt-in{flex-direction:column;align-items:flex-start;gap:10px;padding:10px 16px}
+.lt nav{justify-content:flex-start;gap:6px 14px}.lt nav a{font-size:11px;letter-spacing:.06em}
+.lh{padding:26px 16px 10px}.lh img{height:auto;width:68%;max-width:300px}
+.ls{padding:52px 16px 4px}
+.ph{grid-template-columns:repeat(2,1fr);gap:8px}
+.wr .wm{display:none}
+.st{grid-template-columns:1fr}
+.dj{grid-template-columns:repeat(3,1fr);gap:6px}
 }
-@media(prefers-reduced-motion:reduce){.lv-fig,.lv-lines path,.lv-eq i,.lv-cur,.lv-vf,.lv-bars i{animation:none!important}.lv-lines path{stroke-dashoffset:0}.lv-node,.lv-photo-wrap,.lv-lines circle{animation:none!important;opacity:1;transform:none}}
-</style></head><body><div class="mn-page"><main><div class="lv"><div class="mn-title lv-title"><h1>Joe Freedman</h1><p class="mn-mono">Brooklyn, NY</p></div><div class="lv-stage"><img class="lv-fig" src="/photos/sketch.png" alt="Ink sketch of a tall figure in a ribbed sweater and patched jeans" width="2580" height="3810"><svg class="lv-lines" viewBox="0 0 1000 680" preserveAspectRatio="none" aria-hidden="true">
-<path d="M285,118 C380,118 380,362 441,362"/><circle cx="441" cy="362" r="3.5"/>
-<path d="M715,118 C620,118 620,342 546,342"/><circle cx="546" cy="342" r="3.5"/>
-<path d="M285,450 C380,450 400,469 466,469"/><circle cx="466" cy="469" r="3.5"/>
-<path d="M715,450 C620,450 600,508 526,508"/><circle cx="526" cy="508" r="3.5"/></svg><div class="lv-photo-wrap"><a class="lv-node lv-photo" href="/photography/"><span class="lv-n"><span>01</span><span class="lv-g lv-vf"></span></span><span class="lv-t">Photography <span class="lv-arrow">&rarr;</span></span><span class="lv-d">Portraits, events, BTS</span></a><div class="lv-chips"><a href="/portraits/">Portraits</a><a href="/outlander/">Outlander</a><a href="/sadder-days/">Sadder Days</a><a href="/landscapes/">Landscapes/Nature</a><a href="/all/">All</a></div></div><a class="lv-node lv-write" href="/writing/"><span class="lv-n"><span>02</span><span class="lv-cur"></span></span><span class="lv-t">Writing <span class="lv-arrow">&rarr;</span></span><span class="lv-d">Reporting, essays, copy, press</span></a><a class="lv-node lv-dm" href="/digital-marketing/"><span class="lv-n"><span>03</span><span class="lv-g lv-bars"><i></i><i></i><i></i><i></i></span></span><span class="lv-t">Digital Marketing <span class="lv-arrow">&rarr;</span></span><span class="lv-d">Social, campaigns, creator work</span></a><a class="lv-node lv-dj" href="/dj/"><span class="lv-n"><span>04</span><span class="lv-g lv-eq"><i></i><i></i><i></i><i></i></span></span><span class="lv-t">DJ <span class="lv-arrow">&rarr;</span></span><span class="lv-d">House, rap, afrobeats, ambient</span></a></div></div><footer class="mn-foot"><h2>Contact</h2><p><a href="mailto:joe.freedman29@gmail.com">joe.freedman29@gmail.com</a></p><p class="mn-links"><a href="https://www.instagram.com/joe_freedman">Instagram</a> <a href="https://linkedin.com/in/joe-freedman-321673194">LinkedIn</a></p><p class="mn-copy">&copy; 2026 Joe Freedman</p></footer></main></div></body></html>
+@media(prefers-reduced-motion:reduce){.lh img{animation:none}.rv-on .rv{opacity:1!important;transform:none!important;transition:none}}
+</style></head><body><header class="lt"><div class="lt-in"><a class="lt-mark" href="/">Joe Freedman</a><nav><a href="#photography">Photography</a><a href="#writing">Writing</a><a href="#digital-marketing">Digital Marketing</a><a href="#dj">DJ</a></nav></div></header><main><section class="lh"><h1>Joe Freedman</h1><p>Brooklyn, NY</p><img src="/photos/sketch.png" alt="Ink sketch of a tall figure in a ribbed sweater and patched jeans" width="2580" height="3810"><div class="lscroll">Scroll &darr;</div></section><section class="ls" id="photography"><div class="ls-head rv"><div><span class="ls-n">01</span><h2>Photography</h2><p class="ls-sub">Portraits, events, BTS</p></div><a class="ls-more" href="/photography/">See all &rarr;</a></div><div class="ls-body"><div class="ph"><a class="rv" href="/portraits/"><img loading="lazy" src="/photos/portrait-new-01.jpg" alt="Photograph, Portraits series"><span>Portraits</span></a><a class="rv" href="/outlander/"><img loading="lazy" src="/photos/o-n01.jpg" alt="Photograph, Outlander series"><span>Outlander</span></a><a class="rv" href="/sadder-days/"><img loading="lazy" src="/photos/church-doorway.jpg" alt="Photograph, Sadder Days series"><span>Sadder Days</span></a><a class="rv" href="/landscapes/"><img loading="lazy" src="/photos/landscape-new-01.jpg" alt="Photograph, Landscapes series"><span>Landscapes</span></a></div></div></section><section class="ls" id="writing"><div class="ls-head rv"><div><span class="ls-n">02</span><h2>Writing</h2><p class="ls-sub">Reporting, essays, copy, press</p></div><a class="ls-more" href="/writing/">See all &rarr;</a></div><div class="ls-body"><div class="wr"><a class="wl rv" href="/writing/"><span class="wt">The Foods We Never Outgrow</span><span class="wm">Waiting Magazine</span></a><a class="wl rv" href="/writing/"><span class="wt">A Few Steps Away From the Bass</span><span class="wm">Substack</span></a><a class="wl rv" href="/writing/"><span class="wt">Freddie Gibbs reflects on past, embraces successes with $oul $old $eparately</span><span class="wm">The Daily Texan</span></a><a class="wl rv" href="/writing/"><span class="wt">Student-led clothing brand Grandioso designs with purpose</span><span class="wm">The Daily Texan</span></a></div></div></section><section class="ls" id="digital-marketing"><div class="ls-head rv"><div><span class="ls-n">03</span><h2>Digital Marketing</h2><p class="ls-sub">Artist campaigns on TikTok</p></div><a class="ls-more" href="/digital-marketing/">See all &rarr;</a></div><div class="ls-body"><div class="st"><a class="rv" href="/digital-marketing/"><b>85M</b><i>Impressions</i><em>Chris Mula<br>“Go To Work”<br>40 posts across 27 TikTok accounts</em></a><a class="rv" href="/digital-marketing/"><b>15M</b><i>Impressions</i><em>Lijay<br>“Keep Calm Love Freaks”<br>11 posts across 12 TikTok accounts</em></a><a class="rv" href="/digital-marketing/"><b>5.9M</b><i>Impressions</i><em>Syncsv<br>“fall in drugs”<br>18 posts across 14 TikTok accounts</em></a></div></div></section><section class="ls" id="dj"><div class="ls-head rv"><div><span class="ls-n">04</span><h2>DJ</h2><p class="ls-sub">Free Joe, East Williamsburg</p></div><a class="ls-more" href="/dj/">See all &rarr;</a></div><div class="ls-body"><div class="dj"><div class="rv"><img loading="lazy" src="/photos/dj-1.jpg" alt="DJ set photo"></div><div class="rv"><img loading="lazy" src="/photos/dj-2.jpg" alt="DJ set photo"></div><div class="rv"><img loading="lazy" src="/photos/dj-3.jpg" alt="DJ set photo"></div></div><div class="dj-tags rv"><span>House</span><span>Rap</span><span>Afrobeats</span><span>Ambient</span><span>@freeeeeejoe</span></div></div></section></main><div class="mn-page" style="max-width:1100px;margin:0 auto;padding:0 20px"><footer class="mn-foot"><h2>Contact</h2><p><a href="mailto:joe.freedman29@gmail.com">joe.freedman29@gmail.com</a></p><p class="mn-links"><a href="https://www.instagram.com/joe_freedman">Instagram</a> <a href="https://linkedin.com/in/joe-freedman-321673194">LinkedIn</a></p><p class="mn-copy">&copy; 2026 Joe Freedman</p></footer></div><script>(function(){var d=document.documentElement;if(!('IntersectionObserver' in window))return;var els=[].slice.call(document.querySelectorAll('.rv'));var vh=window.innerHeight;els.forEach(function(el){var r=el.getBoundingClientRect();if(r.top<vh*0.9)el.classList.add('in')});d.classList.add('rv-on');var io=new IntersectionObserver(function(es){es.forEach(function(x){if(x.isIntersecting){x.target.classList.add('in');io.unobserve(x.target)}})},{threshold:.12,rootMargin:'0px 0px -6% 0px'});els.forEach(function(el){if(!el.classList.contains('in'))io.observe(el)});
+var links=[].slice.call(document.querySelectorAll('.lt nav a'));var secs=links.map(function(a){return document.querySelector(a.getAttribute('href'))});window.addEventListener('scroll',function(){var y=window.scrollY+120,k=-1;secs.forEach(function(s,i){if(s&&s.offsetTop<=y)k=i});links.forEach(function(a,i){a.classList.toggle('on',i===k)})},{passive:true})})();</script></body></html>
