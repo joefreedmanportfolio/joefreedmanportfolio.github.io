@@ -101,3 +101,5 @@ dialog#dlg::backdrop{background:rgba(17,17,17,.45)}
 .cd-tiles{margin-top:18px}
 .cd-top h2{font-family:'Inter','Helvetica Neue',Arial,sans-serif;font-weight:700;letter-spacing:-.02em;font-size:clamp(38px,6vw,68px);line-height:1}
 @media(max-width:640px){.cd-top h2{font-size:clamp(26px,9vw,38px)}}
+.cd-stats{grid-template-columns:repeat(3,1fr)}
+@media(max-width:560px){.cd-stats{grid-template-columns:repeat(3,1fr)}.cd-stats div{padding:16px 10px;border-top:0!important;border-left:1px solid #e2e2e2!important}.cd-stats div:first-child{border-left:0!important;padding-left:0}.cd-stats b{font-size:clamp(20px,6.4vw,26px)}.cd-stats span{font-size:9px;letter-spacing:.06em;line-height:1.3}}
