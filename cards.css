@@ -48,3 +48,19 @@ dialog#dlg::backdrop{background:rgba(17,17,17,.45)}
 @media(max-width:900px){.cd-grid{grid-template-columns:repeat(2,1fr)}.cd-tiles{grid-template-columns:repeat(2,1fr)}}
 @media(max-width:560px){.cd-top{margin-top:28px;align-items:flex-start}.cd-top img{width:84px}.cd-grid{gap:10px}.cd-card{min-height:130px;padding:16px}.cd-title{font-size:16px}.cd-tiles .cd-tile{min-height:160px;padding:14px}.cd-imp{font-size:26px}.cd-grid:not(.cd-tiles){grid-template-columns:1fr}.cd-stats{grid-template-columns:1fr 1fr}.cd-stats div{padding:16px 12px;border-top:1px solid #e2e2e2}.cd-stats div:nth-child(odd){border-left:0;padding-left:0}.cd-stats div:nth-child(-n+2){border-top:0}.cd-dbody{padding:28px 20px 24px}.cd-chips{flex-wrap:nowrap;overflow-x:auto;margin-right:-20px;padding-right:20px;-webkit-overflow-scrolling:touch}.cd-chip{white-space:nowrap}.cd-sp{display:none}}
 @media(prefers-reduced-motion:reduce){.cd-card,.cd-tile{animation:none;opacity:1}.cd-bar i{animation:none;width:var(--w)}}
+
+/* digital marketing: cover-led tiles */
+.cd-tiles{gap:26px 22px}
+.cd-tile{border:0;background:transparent;padding:0;min-height:0;gap:8px;box-shadow:none}
+.cd-tile:hover,.cd-tile:focus-visible{transform:none;border:0;box-shadow:none}
+.cd-cv{position:relative;display:block;aspect-ratio:1;overflow:hidden;background:#e6e6e6}
+.cd-cv:after{content:"";position:absolute;inset:0;background:linear-gradient(transparent 42%,rgba(0,0,0,.78));pointer-events:none}
+.cd-cover{width:100%;height:100%;object-fit:cover;display:block;transition:transform .5s cubic-bezier(.2,.7,.2,1)}
+.cd-tile:hover .cd-cover,.cd-tile:focus-visible .cd-cover{transform:scale(1.05)}
+.cd-cv .cd-no{position:absolute;left:12px;top:12px;z-index:1;color:#fff;text-shadow:0 1px 4px rgba(0,0,0,.5)}
+.cd-cv .cd-imp{position:absolute;left:12px;bottom:10px;z-index:1;color:#fff;margin:0;font-size:36px;font-weight:400}
+.cd-cv .cd-open{right:12px;top:8px;z-index:1;color:#fff;text-shadow:0 1px 4px rgba(0,0,0,.5)}
+.cd-tile:hover .cd-open{color:#fff}
+.cd-tile .cd-bar{margin:0;height:2px}
+.cd-dcover{width:140px;height:140px;object-fit:cover;display:block;margin:0 0 18px}
+@media(max-width:560px){.cd-tiles{gap:20px 12px}.cd-tiles .cd-tile{padding:0;min-height:0}.cd-cv .cd-imp{font-size:26px;left:9px;bottom:8px}.cd-cv .cd-no{left:9px;top:9px}.cd-cv .cd-open{right:9px}.cd-artist{font-size:13px}.cd-songl{font-size:12px}.cd-dcover{width:104px;height:104px}}
