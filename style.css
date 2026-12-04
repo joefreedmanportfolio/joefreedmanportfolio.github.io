@@ -45,6 +45,7 @@ html, body, #root { margin: 0; min-height: 100%; }
 @media (max-width: 560px) { .mn-subnav { grid-template-columns: 1fr; } }
 
 .mn-layout { display: flex; gap: 4px; }
+.mn-layout .mn-lay-dot { align-self: center; color: var(--mn-muted); font-size: 13px; padding: 0 2px; }
 .mn-layout button {
     border: 0; background: none; font: inherit; font-size: 11px; letter-spacing: 0.12em; text-transform: uppercase;
     color: var(--mn-muted); cursor: pointer; padding: 0 4px 3px;
