@@ -72,3 +72,4 @@
 .dm-more{padding:0 0 22px 58px;font-size:14px;line-height:1.6;max-width:760px}.dm-more p{margin:0 0 8px;color:#444}
 @media(max-width:760px){.dm-stats{grid-template-columns:1fr 1fr}.dm-stats>div{padding:18px 14px;border-top:1px solid var(--mn-hairline)}.dm-stats>div:nth-child(odd){border-left:0;padding-left:0}.dm-stats>div:nth-child(-n+2){border-top:0}
 .dm-cols{display:none}.dm-r summary{grid-template-columns:30px 1fr auto 16px;grid-template-areas:"no who im pl" ". fmt fmt fmt";gap:6px 12px}.dm-no{grid-area:no}.dm-who{grid-area:who}.dm-im{grid-area:im}.dm-pl{grid-area:pl}.dm-fmt{grid-area:fmt}.dm-more{padding-left:42px}}
+.mn-index-land .mn-idx-tag{font-family:'Inter',sans-serif;font-weight:700}
