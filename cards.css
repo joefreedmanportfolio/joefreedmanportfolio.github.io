@@ -89,3 +89,9 @@ dialog#dlg::backdrop{background:rgba(17,17,17,.45)}
 .cd-cv .cd-imp{font-size:34px;letter-spacing:-.01em}
 @media(max-width:900px){.cd-grid:not(.cd-tiles){grid-template-columns:repeat(3,1fr)}}
 @media(max-width:640px){.cd-grid:not(.cd-tiles){grid-template-columns:repeat(2,1fr);gap:24px 12px}.cd-card .cd-title{font-size:15px}.cd-card:not(.cd-has) .cd-title{font-size:16px}.cd-card:not(.cd-has){padding:12px}.cd-top h2{font-size:42px}}
+.cd-grid>*{min-width:0}
+.cd-grid:not(.cd-tiles){grid-template-columns:repeat(4,minmax(0,1fr))}
+.cd-tiles{grid-template-columns:repeat(4,minmax(0,1fr))}
+.cd-has .cd-img{max-width:100%}
+@media(max-width:900px){.cd-grid:not(.cd-tiles),.cd-tiles{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:640px){.cd-grid:not(.cd-tiles),.cd-tiles{grid-template-columns:repeat(2,minmax(0,1fr))}}
