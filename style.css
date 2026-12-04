@@ -325,7 +325,7 @@ img.mn-idx-thumb { display: none; }
 .mn-dd nav a.mn-grp-end{border-bottom:1px solid var(--mn-ink)}
 .mn-top .mn-dd nav a[aria-current="page"]{box-shadow:none}
 .mn-fly{position:relative;display:flex;align-items:baseline}
-.mn-fly>a{flex:1}
+.mn-fly>a{flex:1;white-space:nowrap}
 .mn-fly-dd>summary{list-style:none;cursor:pointer;color:var(--mn-muted);font-size:10px;padding:0 2px 0 8px;user-select:none}
 .mn-fly-dd>summary::-webkit-details-marker{display:none}
 .mn-fly-nav{display:none;position:absolute;left:100%;top:-9px;min-width:0;width:max-content;max-width:200px;background:#fff;border:1px solid var(--mn-ink);padding:8px 14px;z-index:70;flex-direction:column;margin-left:-1px}
