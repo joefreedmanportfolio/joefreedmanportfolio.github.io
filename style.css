@@ -355,3 +355,14 @@ img.mn-idx-thumb { display: none; }
 .ls-more{font:700 13px/1 -apple-system,BlinkMacSystemFont,'Helvetica Neue',Helvetica,Arial,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:#000;text-decoration:none;border:2px solid #000;padding:10px 14px;display:inline-block;transition:background .2s,color .2s}
 .ls-more:hover{background:#000;color:#fafafa}
 .mn-foot h2{font-weight:800}
+
+/* Photography landing: distinctive editorial category rows on desktop */
+@media (min-width: 641px) {
+    .mn-index { flex-direction: column; align-items: stretch; gap: 0; margin-top: 12px; padding: 0; border-bottom: 0; }
+    .mn-index a { display: flex; gap: 18px; align-items: center; padding: 20px 4px; border-bottom: 1px solid var(--mn-hairline); }
+    .mn-index .mn-idx-tag { font-size: 20px; letter-spacing: 0.16em; transition: transform 0.18s ease; }
+    .mn-index a:hover .mn-idx-tag { transform: translateX(6px); }
+    .mn-index .mn-idx-num { font-size: 11px; }
+    .mn-index .mn-idx-count { margin-left: auto; font-size: 12px; }
+    .mn-index img.mn-idx-thumb { display: block; width: 68px; height: 68px; object-fit: cover; background: #efefef; }
+}
