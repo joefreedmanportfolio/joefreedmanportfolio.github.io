@@ -6,7 +6,7 @@
 <title>Joe Freedman — Photography</title>
 <meta name="description" content="Joe Freedman is a photographer in Brooklyn, NY. Portraits and photography from music video sets and events.">
 <link rel="stylesheet" href="/style.css">
-<style>.mn-foot{border-top:0;margin-top:36px;padding-top:0}.mn-sites a,.mn-sites a:visited{color:#8a8a8a;text-decoration:none}.mn-sites a:hover{color:#111}.mn-title h1.ph-name{font-size:clamp(20px,2.6vw,32px);margin:0}.ph-big{font-family:AB,'Archivo Black',sans-serif;font-size:min(108px,10.5vw);line-height:1.05;letter-spacing:-0.01em;margin:16px 0 8px;color:var(--mn-ink)}.mn-title .ph-sub{font-size:15px;letter-spacing:0.22em;color:var(--mn-ink);margin-top:14px;font-weight:500}</style></head>
+<style>.mn-foot{border-top:0;margin-top:36px;padding-top:0}.mn-sites a,.mn-sites a:visited{color:#8a8a8a;text-decoration:none}.mn-sites a:hover{color:#111}.mn-title h1.ph-name{font-size:clamp(20px,2.6vw,32px);margin:0}.ph-big{font-family:AB,'Archivo Black',sans-serif;font-size:min(108px,10.5vw);line-height:1.05;letter-spacing:-0.01em;margin:16px 0 8px;color:var(--mn-ink)}.mn-title .ph-sub{font-size:15px;letter-spacing:0.22em;color:var(--mn-ink);margin-top:14px;font-weight:500}.mn-idx-rowline{display:flex;align-items:center;border-bottom:1px solid var(--mn-hairline)}.mn-idx-rowline>a.mn-idx-link{flex:1;border-bottom:0 !important}.mn-idx-toggle{margin:0 4px 0 16px;padding:6px 10px;border:0;background:none;cursor:pointer;font:16px/1 -apple-system,BlinkMacSystemFont,'Helvetica Neue',Helvetica,Arial,sans-serif;color:var(--mn-muted);transition:color .18s ease}.mn-idx-toggle:hover{color:var(--mn-ink)}.mn-idx-sub{padding-left:34px;border-bottom:1px solid var(--mn-hairline)}.mn-idx-sub a:last-child{border-bottom:0}.mn-idx-sub .mn-idx-tag{font-size:14px !important;font-weight:600 !important}@media (max-width:640px){.mn-idx-sub .mn-idx-tag{font-size:13px !important}.mn-idx-sub img.mn-idx-thumb{width:44px !important;height:44px !important}}</style></head>
 <body>
 <div class="mn-page">
 <header class="mn-top">
@@ -45,7 +45,17 @@
     </div>
     <nav class="mn-index" aria-label="Galleries">
     
-    <a href="/sadder-days/"><span class="mn-idx-num">01</span><span class="mn-idx-tag">Sadder Days</span><span class="mn-idx-count">39</span><img class="mn-idx-thumb" src="/photos/church-doorway.jpg" alt="" loading="lazy"></a>
+    <div class="mn-idx-item">
+      <div class="mn-idx-rowline">
+        <a class="mn-idx-link" href="/sadder-days/"><span class="mn-idx-num">01</span><span class="mn-idx-tag">Sadder Days</span><span class="mn-idx-count">39</span><img class="mn-idx-thumb" src="/photos/church-doorway.jpg" alt="" loading="lazy"></a>
+        <button type="button" class="mn-idx-toggle" aria-expanded="false" aria-controls="sd-sub" aria-label="Show Sadder Days categories">+</button>
+      </div>
+      <div class="mn-idx-sub" id="sd-sub" hidden>
+        <a href="/sadder-days/etwt/"><span class="mn-idx-num">01</span><span class="mn-idx-tag">Every Time We Touch</span><span class="mn-idx-count">8</span><img class="mn-idx-thumb" src="/photos/etwt-new-01.jpg" alt="" loading="lazy"></a>
+        <a href="/sadder-days/contact/"><span class="mn-idx-num">02</span><span class="mn-idx-tag">Contact</span><span class="mn-idx-count">11</span><img class="mn-idx-thumb" src="/photos/c-closeup.jpg" alt="" loading="lazy"></a>
+        <a href="/sadder-days/trans-pecos/"><span class="mn-idx-num">03</span><span class="mn-idx-tag">Trans Pecos</span><span class="mn-idx-count">20</span><img class="mn-idx-thumb" src="/photos/portrait-new-03.jpg" alt="" loading="lazy"></a>
+      </div>
+    </div>
     
     <a href="/outlander/"><span class="mn-idx-num">02</span><span class="mn-idx-tag">Outlander Magazine</span><span class="mn-idx-count">43</span><img class="mn-idx-thumb" src="/photos/o-n01.jpg" alt="" loading="lazy"></a>
     
@@ -77,5 +87,5 @@
 </dialog>
 </div>
 <script src="/main.js"></script>
-</body>
+<script>(function(){var b=document.querySelector('.mn-idx-toggle'),sub=document.getElementById('sd-sub');if(!b||!sub)return;b.addEventListener('click',function(){var open=sub.hasAttribute('hidden')?false:true;if(open){sub.setAttribute('hidden','');b.setAttribute('aria-expanded','false');b.textContent='+';b.setAttribute('aria-label','Show Sadder Days categories');}else{sub.removeAttribute('hidden');b.setAttribute('aria-expanded','true');b.textContent='\u2212';b.setAttribute('aria-label','Hide Sadder Days categories');}});})();</script></body>
 </html>
