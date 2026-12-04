@@ -64,3 +64,28 @@ dialog#dlg::backdrop{background:rgba(17,17,17,.45)}
 .cd-tile .cd-bar{margin:0;height:2px}
 .cd-dcover{width:140px;height:140px;object-fit:cover;display:block;margin:0 0 18px}
 @media(max-width:560px){.cd-tiles{gap:20px 12px}.cd-tiles .cd-tile{padding:0;min-height:0}.cd-cv .cd-imp{font-size:26px;left:9px;bottom:8px}.cd-cv .cd-no{left:9px;top:9px}.cd-cv .cd-open{right:9px}.cd-artist{font-size:13px}.cd-songl{font-size:12px}.cd-dcover{width:104px;height:104px}}
+@font-face{font-family:AB;src:url(/ab.woff) format('woff');font-weight:400;font-display:swap}
+
+/* refurbish: heavy titles, cover-led grids, less text */
+.cd-title,.cd-artist,.cd-top h2,.cd-dh,.cd-imp,.cd-big,.cd-stats b{font-family:AB,'Arial Black',Impact,sans-serif;font-weight:400}
+.cd-top h2{font-size:clamp(38px,6vw,68px);letter-spacing:-.015em;line-height:1;text-transform:none}
+.cd-stats b{font-size:clamp(24px,3.4vw,40px);letter-spacing:-.01em}
+.cd-grid:not(.cd-tiles){grid-template-columns:repeat(4,1fr);gap:34px 22px}
+.cd-card{border:0;background:transparent;padding:0;min-height:0;gap:8px;box-shadow:none;display:flex;flex-direction:column}
+.cd-card:hover,.cd-card:focus-visible{transform:none;border:0;box-shadow:none}
+.cd-card.cd-has{display:flex;flex-direction:column;grid-template-columns:none}
+.cd-has .cd-img{width:100%!important;height:auto!important;aspect-ratio:1;object-fit:cover;grid-column:auto;grid-row:auto;display:block;order:0;transition:transform .5s cubic-bezier(.2,.7,.2,1)}
+.cd-card.cd-has{overflow:visible}.cd-has .cd-img{margin-bottom:4px}
+.cd-card:hover .cd-img,.cd-card:focus-visible .cd-img{opacity:.9}
+.cd-has .cd-syn,.cd-card .cd-open{display:none}
+.cd-has>:not(.cd-img){grid-column:auto}
+.cd-tag{order:1;font:11px/1 -apple-system,BlinkMacSystemFont,'Helvetica Neue',Helvetica,Arial,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:#888}
+.cd-card .cd-title{order:2;font-size:19px;line-height:1.12;padding-right:0;-webkit-line-clamp:4}
+.cd-card .cd-meta{order:3;margin:0;color:#777}
+.cd-card:not(.cd-has){background:#111;color:#fff;aspect-ratio:1;padding:16px;justify-content:space-between}
+.cd-card:not(.cd-has) .cd-tag{order:0;color:#aaa}.cd-card:not(.cd-has) .cd-title{order:1;color:#fff;font-size:21px;margin-top:auto}.cd-card:not(.cd-has) .cd-meta{order:2;color:#aaa}
+.cd-artist{font-size:16px;line-height:1.15;font-weight:400}
+.cd-songl{font-size:12px}
+.cd-cv .cd-imp{font-size:34px;letter-spacing:-.01em}
+@media(max-width:900px){.cd-grid:not(.cd-tiles){grid-template-columns:repeat(3,1fr)}}
+@media(max-width:640px){.cd-grid:not(.cd-tiles){grid-template-columns:repeat(2,1fr);gap:24px 12px}.cd-card .cd-title{font-size:15px}.cd-card:not(.cd-has) .cd-title{font-size:16px}.cd-card:not(.cd-has){padding:12px}.cd-top h2{font-size:42px}}
