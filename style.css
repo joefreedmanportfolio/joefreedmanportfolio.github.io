@@ -141,7 +141,7 @@ html, body, #root { margin: 0; min-height: 100%; }
 .mn-st-item {
     flex: none; width: 16%; height: 300px; object-fit: cover; background: #efefef;
     scroll-snap-align: center; cursor: zoom-in;
-    transition: transform 0.25s ease, opacity 0.25s ease, filter 0.25s ease;
+    transition: transform 0.25s ease, opacity 0.25s ease;
 }
 .mn-index {
     display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px 28px;

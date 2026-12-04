@@ -5,18 +5,23 @@
     // ---------- filmstrip center focus ----------
     var stripEl = document.querySelector('.mn-strip');
     if (stripEl) {
+        var stItems = [].slice.call(stripEl.querySelectorAll('.mn-st-item'));
+        stItems.forEach(function (i) { i.style.transition = 'none'; i.style.willChange = 'transform, opacity'; });
+        var stTicking = false;
         var stripFocus = function () {
+            stTicking = false;
             var mid = stripEl.scrollLeft + stripEl.clientWidth / 2;
-            stripEl.querySelectorAll('.mn-st-item').forEach(function (cc) {
+            stItems.forEach(function (cc) {
                 var cMid = cc.offsetLeft + cc.offsetWidth / 2;
                 var d = Math.min(1, Math.abs(mid - cMid) / (stripEl.clientWidth * 0.62));
                 cc.style.transform = 'scale(' + (1.5 - d * 0.7) + ')';
                 cc.style.opacity = String(1 - d * 0.55);
-                cc.style.filter = 'grayscale(' + (d * 0.65) + ')';
             });
         };
-        stripEl.addEventListener('scroll', stripFocus);
-        var t = stripEl.querySelectorAll('.mn-st-item')[3];
+        stripEl.addEventListener('scroll', function () {
+            if (!stTicking) { stTicking = true; requestAnimationFrame(stripFocus); }
+        }, { passive: true });
+        var t = stItems[3];
         if (t) stripEl.scrollLeft = t.offsetLeft + t.offsetWidth / 2 - stripEl.clientWidth / 2;
         stripFocus();
     }
