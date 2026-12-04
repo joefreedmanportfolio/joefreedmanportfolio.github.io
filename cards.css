@@ -96,3 +96,6 @@ dialog#dlg::backdrop{background:rgba(17,17,17,.45)}
 @media(max-width:900px){.cd-grid:not(.cd-tiles),.cd-tiles{grid-template-columns:repeat(3,minmax(0,1fr))}}
 @media(max-width:640px){.cd-grid:not(.cd-tiles),.cd-tiles{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:640px){.cd-wrap{padding:0}.cd-cv .cd-imp{font-size:24px}.cd-card .cd-meta{font-size:10px;line-height:1.35}.cd-card:not(.cd-has) .cd-meta{font-size:10px}}
+
+.cd-top{margin-bottom:56px}
+.cd-tiles{margin-top:18px}
