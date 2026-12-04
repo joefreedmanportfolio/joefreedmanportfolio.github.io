@@ -99,3 +99,5 @@ dialog#dlg::backdrop{background:rgba(17,17,17,.45)}
 
 .cd-top{margin-bottom:56px}
 .cd-tiles{margin-top:18px}
+.cd-top h2{font-family:'Inter','Helvetica Neue',Arial,sans-serif;font-weight:700;letter-spacing:-.02em;font-size:clamp(38px,6vw,68px);line-height:1}
+@media(max-width:640px){.cd-top h2{font-size:clamp(26px,9vw,38px)}}
