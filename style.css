@@ -311,7 +311,7 @@ img.mn-idx-thumb { display: none; }
 @font-face{font-family:'HVMSig';font-style:normal;font-weight:400;font-display:swap;src:url('/sig.ttf') format('truetype')}
 .mn-foot{position:relative}
 .mn-sig{position:absolute;right:68px;bottom:56px;font-family:'HVMSig',cursive;font-size:78px;line-height:1;color:var(--mn-ink);transform:rotate(-6deg);pointer-events:none;user-select:none}
-@media(max-width:640px){.mn-sig{right:66px;bottom:48px;font-size:64px}}
+@media(max-width:640px){.mn-sig{display:none}}
 .mn-dd{position:relative;margin-left:auto}
 .mn-dd summary{list-style:none;display:block;cursor:pointer;font-size:11px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:var(--mn-ink);padding-bottom:3px;user-select:none}
 .mn-dd summary::marker,.mn-dd summary::-webkit-details-marker{content:'';display:none}
