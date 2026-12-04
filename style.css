@@ -1,5 +1,5 @@
-.mn-wordmark img{height:34px;width:auto;display:block}
-@media(max-width:640px){.mn-wordmark img{height:26px}}
+.mn-wordmark img{height:26px;width:auto;display:block}
+@media(max-width:640px){.mn-wordmark img{height:22px}}
 html { scroll-behavior: smooth; }
 html, body, #root { margin: 0; min-height: 100%; }
 ::selection { background: #0f0f0f; color: #fff; }
