@@ -322,6 +322,8 @@ img.mn-idx-thumb { display: none; }
 .mn-dd nav a{display:block;padding:10px 0;border-bottom:1px solid var(--mn-hairline)}
 .mn-dd nav a:last-child{border-bottom:0}
 .mn-dd nav a.mn-dd-sub{padding-left:24px;font-size:10px;color:var(--mn-muted)}
+.mn-dd nav a.mn-grp-end{border-bottom:1px solid var(--mn-ink)}
+.mn-top .mn-dd nav a[aria-current="page"]{box-shadow:none}
 .mn-fly{position:relative;display:flex;align-items:baseline}
 .mn-fly>a{flex:1}
 .mn-fly-dd>summary{list-style:none;cursor:pointer;color:var(--mn-muted);font-size:10px;padding:0 2px 0 8px;user-select:none}
