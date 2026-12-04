@@ -345,3 +345,8 @@ img.mn-idx-thumb { display: none; }
 @media(min-width:900px){.ph-hero{display:block;max-width:520px;max-height:60vh;width:auto;height:auto;margin-left:auto;margin-right:auto}}.ph-div{border:0;border-top:1px solid var(--mn-ink);margin:-38px -48px 22px;height:0;position:relative}.mn-strip{margin-top:0!important;padding-top:22px!important}@media(max-width:860px){.ph-div{margin:0 -20px 22px}}
 
 .mn-index .mn-idx-tag{font-family:'Inter',sans-serif;font-weight:700}
+
+/* Sites line moved into photography footer: keep mono styling */
+.mn-foot .mn-sites { margin-top: 0; margin-bottom: 40px; font-size: 10px; }
+.mn-foot .mn-sites a { font-size: inherit; font-weight: inherit; letter-spacing: inherit; color: var(--mn-muted); box-shadow: none; }
+.mn-foot .mn-sites a:hover { color: var(--mn-ink); box-shadow: none; }
