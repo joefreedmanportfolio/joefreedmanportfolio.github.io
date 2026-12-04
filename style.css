@@ -36,7 +36,7 @@ html, body, #root { margin: 0; min-height: 100%; }
 .mn-crumb a { color: var(--mn-muted); text-decoration: none; transition: color 0.18s ease; }
 .mn-crumb a:hover { color: var(--mn-ink); }
 .mn-page-head { display: flex; align-items: baseline; gap: 18px; margin-top: 14px; padding-bottom: 20px; border-bottom: 1px solid var(--mn-hairline); }
-.mn-page-head h2 { font-family: AB, 'Arial Black', Impact, sans-serif; font-weight: 400; font-size: clamp(38px, 6vw, 68px); letter-spacing: -0.015em; line-height: 1; }
+.mn-page-head h2 { font-family: 'Inter', 'Helvetica Neue', Arial, sans-serif; font-weight: 700; font-size: clamp(38px, 6vw, 68px); letter-spacing: -0.02em; line-height: 1; }
 @media (max-width: 640px) { .mn-page-head h2 { font-size: clamp(26px, 9vw, 38px); } }
 .mn-page-head .mn-sec-count { margin-left: auto; }
 .mn-all-head { margin-top: 56px; }
@@ -116,6 +116,7 @@ html, body, #root { margin: 0; min-height: 100%; }
 .mn-mono p + p { margin-top: 14px; }
 .mn-mono-tl { position: absolute; left: 0; top: 24px; max-width: 60%; }
 @font-face{font-family:AB;src:url(/ab.woff) format('woff');font-weight:400;font-display:swap}
+@font-face{font-family:'Inter';src:url(/inter-bold.woff2) format('woff2');font-weight:700;font-display:swap}
 @font-face {
     font-family: 'Rock Salt';
     font-style: normal;
