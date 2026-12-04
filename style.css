@@ -350,3 +350,8 @@ img.mn-idx-thumb { display: none; }
 .mn-foot .mn-sites { margin-top: 0; margin-bottom: 40px; font-size: 10px; }
 .mn-foot .mn-sites a { font-size: inherit; font-weight: inherit; letter-spacing: inherit; color: var(--mn-muted); box-shadow: none; }
 .mn-foot .mn-sites a:hover { color: var(--mn-ink); box-shadow: none; }
+
+/* Contact form footer button, all pages */
+.ls-more{font:700 13px/1 -apple-system,BlinkMacSystemFont,'Helvetica Neue',Helvetica,Arial,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:#000;text-decoration:none;border:2px solid #000;padding:10px 14px;display:inline-block;transition:background .2s,color .2s}
+.ls-more:hover{background:#000;color:#fafafa}
+.mn-foot h2{font-weight:800}
